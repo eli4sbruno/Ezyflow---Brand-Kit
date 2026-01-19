@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ezyflow - Brand & UI Kit</title>
+    <!-- Importando a fonte Outfit como sugerido para o Logo e UI -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS para estruturação rápida -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Configuração das Cores Personalizadas -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            teal: '#0F5E68',      // Primary / Structure
+                            tealDark: '#0A454D',  // Hover / Active
+                            tealLight: '#1A7A85', // Highlights
+                            coral: '#FF7F50',     // Secondary / Action
+                            coralHover: '#E6683C',// Button Hover
+                            success: '#20BF6B',   // Feedback
+                            text: '#2D3436',      // Main Text
+                            textLight: '#636E72', // Secondary Text
+                            bg: '#F4F7F6',        // Background App
+                            surface: '#FFFFFF'    // Cards
+                        }
+                    },
+                    boxShadow: {
+                        'soft': '0 4px 20px -2px rgba(15, 94, 104, 0.08)',
+                        'card': '0 2px 10px rgba(0,0,0,0.03)',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* Estilos adicionais para apresentação */
+        body {
+            background-color: #eef1f5;
+        }
+        .color-swatch {
+            transition: transform 0.2s ease;
+        }
+        .color-swatch:hover {
+            transform: translateY(-4px);
+        }
+        /* Utilitário para copiar cor */
+        .copy-hint {
+            opacity: 0;
+            transition: opacity 0.2s;
+        }
+        .color-swatch:hover .copy-hint {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="font-sans text-brand-text p-4 md:p-8">
+
+    <div class="max-w-6xl mx-auto space-y-12">
+        
+        <!-- HEADER / LOGO CONCEPT -->
+        <header class="bg-white p-8 rounded-2xl shadow-sm border-l-8 border-brand-teal flex flex-col md:flex-row justify-between items-center gap-6">
+            <div>
+                <h2 class="text-sm font-bold text-brand-textLight tracking-widest uppercase mb-2">Conceito do Logotipo</h2>
+                <div class="text-6xl text-brand-teal tracking-tight">
+                    <span class="font-extrabold">Ezy</span><span class="font-light text-brand-tealLight">flow</span>
+                </div>
+                <p class="mt-2 text-brand-textLight text-sm">Fonte: Outfit (Google Fonts) | Pesos: 800 (ExtraBold) & 300 (Light)</p>
+            </div>
+            <div class="flex items-center gap-4 bg-brand-bg p-4 rounded-xl">
+                <!-- Icon Concept Placeholder -->
+                <div class="w-16 h-16 bg-brand-teal rounded-lg flex items-center justify-center relative overflow-hidden shadow-lg">
+                    <!-- Abstração de Fluxo (Caminho A - Onda) -->
+                    <div class="absolute w-20 h-20 bg-brand-tealLight opacity-30 rounded-full -top-6 -left-6 blur-sm"></div>
+                    <div class="absolute w-8 h-8 bg-brand-coral rounded-full bottom-2 right-2 shadow-sm"></div>
+                    <svg class="w-8 h-8 text-white relative z-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                    </svg>
+                </div>
+                <div class="text-left">
+                    <div class="text-xl font-bold text-brand-teal">ezyflow</div>
+                    <div class="text-xs text-brand-textLight">A gestão que flui.</div>
+                </div>
+            </div>
+        </header>
+
+        <!-- SEÇÃO 1: PALETA DE CORES -->
+        <section>
+            <h2 class="text-2xl font-bold mb-6 text-brand-text flex items-center gap-2">
+                <span class="w-2 h-8 bg-brand-coral rounded-full"></span>
+                Paleta Cromática do Sistema
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- Primary / Structure -->
+                <div class="bg-white p-4 rounded-xl shadow-card cursor-pointer group color-swatch" onclick="copyColor('#0F5E68')">
+                    <div class="h-32 rounded-lg bg-brand-teal flex items-center justify-center text-white relative">
+                        <span class="font-bold">Teal Profundo</span>
+                        <span class="copy-hint absolute bottom-2 text-xs bg-black/20 px-2 py-1 rounded">Copiar</span>
+                    </div>
+                    <div class="mt-3 flex justify-between items-end">
+                        <div>
+                            <p class="font-bold text-lg">#0F5E68</p>
+                            <p class="text-xs text-brand-textLight">Estrutura / Menu / Logo</p>
+                        </div>
+                        <div class="w-8 h-8 rounded-full bg-brand-tealLight border-2 border-white -ml-4" title="Highlight Var"></div>
+                    </div>
+                </div>
+
+                <!-- Secondary / Action -->
+                <div class="bg-white p-4 rounded-xl shadow-card cursor-pointer group color-swatch" onclick="copyColor('#FF7F50')">
+                    <div class="h-32 rounded-lg bg-brand-coral flex items-center justify-center text-white relative">
+                        <span class="font-bold">Coral Vivo</span>
+                        <span class="copy-hint absolute bottom-2 text-xs bg-black/20 px-2 py-1 rounded">Copiar</span>
+                    </div>
+                    <div class="mt-3 flex justify-between items-end">
+                        <div>
+                            <p class="font-bold text-lg">#FF7F50</p>
+                            <p class="text-xs text-brand-textLight">Ação (CTA) / Destaques</p>
+                        </div>
+                        <div class="w-8 h-8 rounded-full bg-brand-coralHover border-2 border-white -ml-4" title="Hover Var"></div>
+                    </div>
+                </div>
+
+                <!-- UI Backgrounds -->
+                <div class="bg-white p-4 rounded-xl shadow-card cursor-pointer group color-swatch" onclick="copyColor('#F4F7F6')">
+                    <div class="h-32 rounded-lg bg-brand-bg border border-gray-200 flex items-center justify-center text-brand-text relative">
+                        <span class="font-bold">Ice Grey</span>
+                        <span class="copy-hint absolute bottom-2 text-xs bg-black/10 px-2 py-1 rounded">Copiar</span>
+                    </div>
+                    <div class="mt-3">
+                        <p class="font-bold text-lg">#F4F7F6</p>
+                        <p class="text-xs text-brand-textLight">Fundo Geral (Calma visual)</p>
+                    </div>
+                </div>
+
+                <!-- Text & Typography -->
+                <div class="bg-white p-4 rounded-xl shadow-card cursor-pointer group color-swatch" onclick="copyColor('#2D3436')">
+                    <div class="h-32 rounded-lg bg-brand-text flex items-center justify-center text-white relative">
+                        <span class="font-bold">Chumbo</span>
+                        <span class="copy-hint absolute bottom-2 text-xs bg-white/20 px-2 py-1 rounded">Copiar</span>
+                    </div>
+                    <div class="mt-3">
+                        <p class="font-bold text-lg">#2D3436</p>
+                        <p class="text-xs text-brand-textLight">Textos / Títulos</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 2: SIMULAÇÃO DE UI (DASHBOARD) -->
+        <section>
+            <h2 class="text-2xl font-bold mb-6 text-brand-text flex items-center gap-2">
+                <span class="w-2 h-8 bg-brand-teal rounded-full"></span>
+                Prova de Conceito: Dashboard UI
+            </h2>
+            <p class="mb-4 text-brand-textLight">Veja como as cores interagem para reduzir a carga cognitiva ("Ocean Flow").</p>
+
+            <!-- MOCKUP CONTAINER -->
+            <div class="w-full h-[600px] bg-brand-bg rounded-xl shadow-2xl overflow-hidden flex border border-gray-200">
+                
+                <!-- Sidebar (Teal Profundo) -->
+                <aside class="w-64 bg-brand-teal text-white flex flex-col hidden md:flex">
+                    <div class="p-6 border-b border-brand-tealLight/30">
+                        <span class="font-extrabold text-xl">Ezy</span><span class="font-light text-xl text-brand-tealLight">flow</span>
+                    </div>
+                    
+                    <nav class="flex-1 p-4 space-y-2">
+                        <a href="#" class="flex items-center gap-3 bg-brand-tealLight/20 text-white p-3 rounded-lg font-medium border-l-4 border-brand-coral">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"></path></svg>
+                            Visão Geral
+                        </a>
+                        <a href="#" class="flex items-center gap-3 text-brand-bg/70 hover:bg-brand-tealLight/10 hover:text-white p-3 rounded-lg transition-colors">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"></path></svg>
+                            Ordens de Serviço
+                        </a>
+                        <a href="#" class="flex items-center gap-3 text-brand-bg/70 hover:bg-brand-tealLight/10 hover:text-white p-3 rounded-lg transition-colors">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+                            Clientes
+                        </a>
+                    </nav>
+
+                    <div class="p-4 border-t border-brand-tealLight/30">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-brand-tealLight flex items-center justify-center font-bold">R</div>
+                            <div class="text-sm">
+                                <p class="font-medium text-white">Rafael (Admin)</p>
+                                <p class="text-brand-bg/60 text-xs">Gráfica Rápida</p>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- Main Content -->
+                <main class="flex-1 overflow-auto relative">
+                    <!-- Topbar -->
+                    <header class="h-16 bg-white border-b border-gray-200 flex items-center justify-between px-8 sticky top-0 z-10">
+                        <h1 class="text-xl font-bold text-brand-text">Bom dia, Rafael ☀️</h1>
+                        <button class="text-brand-textLight hover:text-brand-teal">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"></path></svg>
+                        </button>
+                    </header>
+
+                    <!-- Content Body -->
+                    <div class="p-8 space-y-8">
+                        
+                        <!-- KPI Cards -->
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                            <!-- Card 1 -->
+                            <div class="bg-brand-surface p-6 rounded-xl shadow-card border-l-4 border-brand-teal">
+                                <p class="text-brand-textLight text-sm font-medium mb-1">A Receber Hoje</p>
+                                <div class="flex items-baseline gap-2">
+                                    <h3 class="text-3xl font-bold text-brand-text">R$ 1.250</h3>
+                                    <span class="text-xs text-brand-success font-medium bg-green-100 px-2 py-0.5 rounded-full">3 O.S.</span>
+                                </div>
+                            </div>
+                             <!-- Card 2 -->
+                             <div class="bg-brand-surface p-6 rounded-xl shadow-card border-l-4 border-brand-coral">
+                                <p class="text-brand-textLight text-sm font-medium mb-1">Em Atraso</p>
+                                <div class="flex items-baseline gap-2">
+                                    <h3 class="text-3xl font-bold text-brand-text">2</h3>
+                                    <span class="text-xs text-red-500 font-medium bg-red-100 px-2 py-0.5 rounded-full">Prioridade</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Lista Recente -->
+                        <div class="bg-brand-surface rounded-xl shadow-card p-6">
+                            <div class="flex justify-between items-center mb-6">
+                                <h3 class="font-bold text-lg text-brand-text">Últimos Serviços</h3>
+                                <button class="text-brand-teal font-medium text-sm hover:underline">Ver tudo</button>
+                            </div>
+                            
+                            <table class="w-full text-left">
+                                <thead class="text-xs text-brand-textLight uppercase border-b border-gray-100">
+                                    <tr>
+                                        <th class="pb-3 pl-2">Cliente</th>
+                                        <th class="pb-3">Serviço</th>
+                                        <th class="pb-3">Status</th>
+                                        <th class="pb-3 text-right">Valor</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="text-sm">
+                                    <tr class="border-b border-gray-50 last:border-0 hover:bg-gray-50 transition-colors">
+                                        <td class="py-4 pl-2 font-medium text-brand-text">Mariana Silva</td>
+                                        <td class="py-4 text-brand-textLight">Troca de Tela iPhone 11</td>
+                                        <td class="py-4"><span class="bg-brand-teal/10 text-brand-teal px-2 py-1 rounded text-xs font-bold">Em Análise</span></td>
+                                        <td class="py-4 text-right font-bold text-brand-text">R$ 450,00</td>
+                                    </tr>
+                                    <tr class="border-b border-gray-50 last:border-0 hover:bg-gray-50 transition-colors">
+                                        <td class="py-4 pl-2 font-medium text-brand-text">Carlos Eduardo</td>
+                                        <td class="py-4 text-brand-textLight">Impressão Banner A3</td>
+                                        <td class="py-4"><span class="bg-brand-success/10 text-brand-success px-2 py-1 rounded text-xs font-bold">Pronto</span></td>
+                                        <td class="py-4 text-right font-bold text-brand-text">R$ 120,00</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- FAB (Floating Action Button) -->
+                    <button class="absolute bottom-8 right-8 w-14 h-14 bg-brand-coral hover:bg-brand-coralHover text-white rounded-full shadow-lg hover:shadow-xl transition-all flex items-center justify-center transform hover:scale-105 active:scale-95 group">
+                        <svg class="w-8 h-8 group-hover:rotate-90 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
+                    </button>
+
+                </main>
+            </div>
+        </section>
+
+    </div>
+
+    <script>
+        function copyColor(color) {
+            navigator.clipboard.writeText(color);
+            alert('Cor ' + color + ' copiada para a área de transferência!');
+        }
+    </script>
+</body>
+</html>
